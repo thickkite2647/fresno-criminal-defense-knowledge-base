@@ -1,20 +1,61 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Knowledge Base",
+  "name": "Fresno Criminal Defense Knowledge Base",
   "colors": {
     "primary": "#0B6BB3",
     "light": "#3B9CD9",
     "dark": "#0B6BB3"
   },
+  "favicon": "/favicon.svg",
   "navigation": {
     "groups": [
       {
-        "group": "Home",
+        "group": "Drug Crimes",
         "pages": [
-          "index"
+          "drug-crimes-defense"
+        ]
+      },
+      {
+        "group": "Theft & Property Crimes",
+        "pages": [
+          "theft-crimes-defense"
+        ]
+      },
+      {
+        "group": "Violent Crimes",
+        "pages": [
+          "violent-crimes-defense",
+          "weapons-crimes-defense"
+        ]
+      },
+      {
+        "group": "White Collar & Federal Crimes",
+        "pages": [
+          "computer-crimes-defense"
+        ]
+      },
+      {
+        "group": "Fees & Court Process",
+        "pages": [
+          "bail-reduction-hearing"
+        ]
+      },
+      {
+        "group": "More Topics",
+        "pages": [
+          "sentencing-hearing"
+        ]
+      },
+      {
+        "group": "About",
+        "pages": [
+          "about-this-guide"
         ]
       }
     ]
+  },
+  "footer": {
+    "socials": {}
   }
 }
