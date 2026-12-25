@@ -32,6 +32,9 @@
       {
         "group": "White Collar & Federal Crimes",
         "pages": [
+          "white-collar-crimes-defense",
+          "rico-defense",
+          "racketeering-defense",
           "computer-crimes-defense"
         ]
       },

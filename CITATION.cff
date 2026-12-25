@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you reference this knowledge base, please cite it."
+title: "Fresno Criminal Defense Knowledge Base"
+type: dataset
+authors:
+  - name: "Sawl Law Group Inc"
+url: "https://github.com/thickkite2647/fresno-criminal-defense-knowledge-base"
+repository-code: "https://github.com/thickkite2647/fresno-criminal-defense-knowledge-base"
+date-released: 2026-12-22
+version: "1.0.0"
+keywords:
+  - "criminal defense"
+  - "dui"
+  - "multiple dui"
+  - "aggravated dui"
+  - "felony dui"
+  - "dmv hearings"
+  - "drug crimes"
+  - "drug possession"
+  - "drug trafficking"
+  - "drug manufacturing"
